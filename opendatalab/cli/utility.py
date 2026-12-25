@@ -144,16 +144,16 @@ def exception_handler(func: _Callable) -> _Callable:
                 click.secho(f"Unable to access. Please visit the dataset homepage!", err=True, fg='red')
                 pass
             elif err.STATUS_CODE == 404:
-                click.secho(f"Data not exists!", err=True, fg='red')
+                click.secho(f"Data does not exist!", err=True, fg='red')
                 pass
             elif err.STATUS_CODE == 412:
                 click.secho(f"Access with cdn error!", err=True, fg='red')
                 pass
             elif err.STATUS_CODE == 500:
-                click.secho(f"Internal server occurs!", err=True, fg='red')
+                click.secho(f"Internal server error occurred!", err=True, fg='red')
                 pass
             else:
-                click.secho(f"Error occurs!!!", err=True, fg='red')
+                click.secho(f"Error occurred!!!", err=True, fg='red')
 
             sys.exit(1)
 

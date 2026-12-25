@@ -27,7 +27,7 @@ $ pip3 install opendatalab
 ## Usage:
 
 An **account** is needed to access to opendatalab platform.
-Please visit [offical websit](https://opendatalab.org.cn/register) to get the account username and password first.
+Please visit the [official website](https://opendatalab.org.cn/register) to get the account username and password first.
 
 ### Help
 Show cmd help
