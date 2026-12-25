@@ -16,7 +16,7 @@ from opendatalab.utils import bytes2human
 @exception_handler
 def implement_ls(obj: ContextInfo, dataset: str) -> None:
     """
-    implementation for show dataset files
+    implementation for showing dataset files
     Args:
         obj (ContextInfo):
         dataset (str): dataset name

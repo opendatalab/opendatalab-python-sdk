@@ -136,7 +136,7 @@ def implement_get(obj: ContextInfo, name: str, thread: int, limit_speed: int, co
                 pass
 
     if len(download_info_body) == 0:
-        raise OdlDataNotExistsError(error_msg=f"{name} not exists!")
+        raise OdlDataNotExistsError(error_msg=f"{name} does not exist!")
 
     client.get_api().call_download_log(dataset_name, download_info_body)
     click.echo(f"Scan done, total files: {len(obj_info_list)}, total size: {tqdm.format_sizeof(total_size,divisor=1024)}")
